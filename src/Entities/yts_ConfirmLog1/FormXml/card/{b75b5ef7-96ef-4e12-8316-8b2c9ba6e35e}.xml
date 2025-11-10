@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{b75b5ef7-96ef-4e12-8316-8b2c9ba6e35e}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab name="general" verticallayout="true" id="{076de61d-6046-4874-b8b7-00123dd7ae5d}" IsUserDefined="0">
+          <labels>
+            <label description="" languagecode="1042" />
+          </labels>
+          <columns>
+            <column width="25%">
+              <sections>
+                <section name="ColorStrip" showlabel="false" showbar="false" columns="1" IsUserDefined="0" id="{d3cc4178-5634-4376-b841-d695f49830ac}">
+                  <labels>
+                    <label description="ColorStrip" languagecode="1042" />
+                  </labels>
+                </section>
+              </sections>
+            </column>
+            <column width="75%">
+              <sections>
+                <section name="CardHeader" showlabel="false" showbar="false" columns="111" id="{1b1b961b-fad2-406e-a225-d23084d776fc}" IsUserDefined="0">
+                  <labels>
+                    <label description="머리글" languagecode="1042" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{b18c0826-0671-4baf-a962-e33b5d1d2532}" showlabel="true" locklevel="0">
+                        <labels>
+                          <label description="상태 설명" languagecode="1042" />
+                        </labels>
+                        <control id="statuscode" classid="{5D68B988-0661-4db2-BC3E-17598AD3BE6C}" datafieldname="statuscode" disabled="false" />
+                      </cell>
+                      <cell id="{ef2af0a7-12f8-43dd-8a53-556192fde8b0}" showlabel="true" locklevel="0">
+                        <labels>
+                          <label description="" languagecode="1042" />
+                        </labels>
+                      </cell>
+                      <cell id="{1cd18382-0f4b-4ff2-bec6-fa75385f1e5e}" showlabel="true" locklevel="0">
+                        <labels>
+                          <label description="" languagecode="1042" />
+                        </labels>
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="CardDetails" showlabel="false" showbar="false" columns="1" id="{416a19a4-f7af-464d-8cfb-aa88e25b0a0a}" IsUserDefined="0">
+                  <labels>
+                    <label description="자세히" languagecode="1042" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{b7e3b153-82d4-43a2-802a-317982c85ec1}" showlabel="true" locklevel="0">
+                        <labels>
+                          <label description="제목" languagecode="1042" />
+                        </labels>
+                        <control id="yts_title" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="yts_title" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="CardFooter" showlabel="false" columns="1111" showbar="false" id="{7ecf5956-5aab-4ecf-b7d6-2af2c8d47ae0}" IsUserDefined="0">
+                  <labels>
+                    <label description="바닥글" languagecode="1042" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{4aef0f18-e11c-4a93-bb34-70aaceeb3829}" showlabel="true" locklevel="0">
+                        <labels>
+                          <label description="담당자" languagecode="1042" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" disabled="false" />
+                      </cell>
+                      <cell id="{dabe736d-f1d2-47a4-b015-e52508a26729}" showlabel="true" locklevel="0">
+                        <labels>
+                          <label description="만든 날짜" languagecode="1042" />
+                        </labels>
+                        <control id="createdon" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="createdon" disabled="false" />
+                      </cell>
+                      <cell id="{30cebdf8-0627-4553-bc92-47e938752273}" showlabel="true" locklevel="0">
+                        <labels>
+                          <label description="" languagecode="1042" />
+                        </labels>
+                      </cell>
+                      <cell id="{61306f4a-6cad-4b2d-aab6-7d85ee6573f3}" showlabel="true" locklevel="0">
+                        <labels>
+                          <label description="" languagecode="1042" />
+                        </labels>
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="정보" languagecode="1042" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="이 엔터티의 카드 양식." languagecode="1042" />
+    </Descriptions>
+  </systemform>
+</forms>

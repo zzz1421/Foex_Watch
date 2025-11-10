@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{beceb3b8-e705-48c9-a556-36df373e421f}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yts_subject" select="1" icon="1" preview="1">
+        <row name="result" id="yts_brmasterid">
+          <cell name="yts_subject" width="222" />
+          <cell name="yts_docstatus" width="107" />
+          <cell name="yts_project" width="100" />
+          <cell name="yts_submitter" width="106" />
+          <cell name="yts_submitdate" width="118" />
+          <cell name="yts_budget" width="100" />
+          <cell name="yts_usage" width="100" />
+          <cell name="yts_totalcost" width="102" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_brmaster">
+          <attribute name="yts_brmasterid" />
+          <attribute name="yts_subject" />
+          <attribute name="createdon" />
+          <order attribute="yts_subject" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="yts_docstatus" />
+          <attribute name="yts_project" />
+          <attribute name="yts_submitter" />
+          <attribute name="yts_submitdate" />
+          <attribute name="yts_usage" />
+          <attribute name="yts_totalcost" />
+          <attribute name="yts_budget" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="활성 BRMasters" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

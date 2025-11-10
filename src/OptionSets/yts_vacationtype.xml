@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="yts_vacationtype" localizedName="VacationType" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <ExternalTypeName></ExternalTypeName>
+  <displaynames>
+    <displayname description="VacationType" languagecode="1042" />
+  </displaynames>
+  <Descriptions>
+    <Description description="" languagecode="1042" />
+  </Descriptions>
+  <options>
+    <option value="982160000" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="연차" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="982160001" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="반차(오전)" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="982160002" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="반차(오후)" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="982160003" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="병가" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="982160005" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="공가" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="982160006" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="특별휴가" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="982160007" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="하계휴가" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="982160008" ExternalValue="" IsHidden="0">
+      <labels>
+        <label description="기타" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+  </options>
+</optionset>

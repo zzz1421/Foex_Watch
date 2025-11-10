@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{876fad1f-38d7-41c9-b219-d60cec6228b9}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{e478f93c-23e3-493d-a18c-31e7e48bc315}" IsUserDefined="1">
+          <labels>
+            <label description="" languagecode="1042" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{f81de118-ae34-4cd4-983a-21c1bfa2baf9}">
+                  <labels>
+                    <label description="일반" languagecode="1042" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{399754bc-39d7-4bf2-8c9e-c9b9a6951b6a}">
+                        <labels>
+                          <label description="이름" languagecode="1042" />
+                        </labels>
+                        <control id="yts_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="yts_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{9b020fdb-ec9b-44fb-8654-dd915b0ee762}">
+                        <labels>
+                          <label description="담당자" languagecode="1042" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="정보" languagecode="1042" />
+    </LocalizedNames>
+  </systemform>
+</forms>

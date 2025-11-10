@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{0f4a2c1f-fef0-4c7e-b776-5c24837d6164}</savedqueryid>
+    <layoutxml>
+      <grid name="yts_realcostcontents" jump="yts_contents" select="1" icon="1" preview="0">
+        <row name="yts_realcostcontent" id="yts_realcostcontentid">
+          <cell name="yts_contents" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>64</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_realcostcontent">
+          <attribute name="yts_realcostcontentid" />
+          <attribute name="yts_contents" />
+          <attribute name="createdon" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="RealCostContent 조회 보기" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

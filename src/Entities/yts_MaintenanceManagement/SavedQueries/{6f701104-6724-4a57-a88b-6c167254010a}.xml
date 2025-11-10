@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{6f701104-6724-4a57-a88b-6c167254010a}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yts_title" select="1" icon="1" preview="1">
+        <row name="result" id="yts_maintenancemanagementid">
+          <cell name="yts_date" width="100" />
+          <cell name="yts_equipment" width="113" />
+          <cell name="yts_title" width="300" />
+          <cell name="cr3c6_price" width="100" />
+          <cell name="cr3c6_contents" width="100" />
+          <cell name="cr3c6_status" width="100" />
+          <cell name="cr3c6_remark" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_maintenancemanagement">
+          <attribute name="yts_maintenancemanagementid" />
+          <attribute name="yts_title" />
+          <attribute name="createdon" />
+          <order attribute="yts_title" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="yts_equipment" />
+          <attribute name="cr3c6_price" />
+          <attribute name="yts_date" />
+          <attribute name="cr3c6_contents" />
+          <attribute name="cr3c6_status" />
+          <attribute name="cr3c6_remark" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="유지보수 기록" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

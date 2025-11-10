@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="yts_division" localizedName="Division" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <ExternalTypeName></ExternalTypeName>
+  <displaynames>
+    <displayname description="Division" languagecode="1042" />
+  </displaynames>
+  <Descriptions>
+    <Description description="" languagecode="1042" />
+  </Descriptions>
+  <options>
+    <option value="982160000" ExternalValue="" Color="#002fff" IsHidden="0">
+      <labels>
+        <label description="Tech" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+  </options>
+</optionset>

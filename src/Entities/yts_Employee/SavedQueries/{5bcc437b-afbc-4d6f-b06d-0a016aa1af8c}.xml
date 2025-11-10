@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{5bcc437b-afbc-4d6f-b06d-0a016aa1af8c}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yts_name" select="1" icon="1" preview="1">
+        <row name="result" id="yts_employeeid">
+          <cell name="yts_name" width="87" />
+          <cell name="yts_dateofemployment" width="170" />
+          <cell name="yts_email" width="100" />
+          <cell name="yts_role" width="100" />
+          <cell name="yts_usevacation" width="121" />
+          <cell name="yts_totalvacation" width="129" />
+          <cell name="yts_senior" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_employee">
+          <attribute name="yts_employeeid" />
+          <attribute name="yts_name" />
+          <attribute name="createdon" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="yts_dateofemployment" />
+          <attribute name="yts_email" />
+          <attribute name="yts_role" />
+          <attribute name="yts_totalvacation" />
+          <attribute name="yts_usevacation" />
+          <order attribute="yts_name" descending="false" />
+          <attribute name="yts_senior" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="직원 목록" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

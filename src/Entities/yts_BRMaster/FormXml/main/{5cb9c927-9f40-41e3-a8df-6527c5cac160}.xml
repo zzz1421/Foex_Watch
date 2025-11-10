@@ -1,0 +1,220 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{5cb9c927-9f40-41e3-a8df-6527c5cac160}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls" shownavigationbar="false">
+      <tabs>
+        <tab verticallayout="true" id="{180620c7-c11e-4c1d-9eb2-e31024b7fef1}" IsUserDefined="1" name="예산지출 요구서">
+          <labels>
+            <label description="예산지출 요구서" languagecode="1042" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{9d6dc3c2-7a5f-42b3-8f8a-ec3576cad079}">
+                  <labels>
+                    <label description="일반" languagecode="1042" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{d141277a-5d68-4458-b132-cc3b978ccdc7}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="상태" languagecode="1042" />
+                        </labels>
+                        <control id="yts_docstatus" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="yts_docstatus" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5dcf908b-e738-438b-821c-8d370ad59292}">
+                        <labels>
+                          <label description="지출건명" languagecode="1042" />
+                        </labels>
+                        <control id="yts_subject" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="yts_subject" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{3da3b1a2-c12d-440f-84dd-3f7ab88abc6d}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="프로젝트명" languagecode="1042" />
+                        </labels>
+                        <control id="yts_project" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="yts_project" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1d58f792-25a7-422d-b0b4-6e8d45e0372f}" locklevel="0" colspan="1" rowspan="1" visible="false">
+                        <labels>
+                          <label description="기안일자" languagecode="1042" />
+                        </labels>
+                        <control id="yts_submitdate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="yts_submitdate" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{c0c957cf-2008-4431-b375-250cbf2c2c8e}" locklevel="0" colspan="1" rowspan="1" visible="false">
+                        <labels>
+                          <label description="기안자" languagecode="1042" />
+                        </labels>
+                        <control id="yts_submitter" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="yts_submitter" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{34dec854-261d-4d82-b095-02d8f7f18e65}" visible="false">
+                        <labels>
+                          <label description="담당자" languagecode="1042" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{223b2dfd-5e20-4897-b655-a19df7b09d34}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="예산비목" languagecode="1042" />
+                        </labels>
+                        <control id="yts_budget" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="yts_budget" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{d3222fb5-b1ed-4fdf-9c9d-32aeaec68cb4}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="사용처" languagecode="1042" />
+                        </labels>
+                        <control id="yts_usage" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="yts_usage" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{47a49985-19ac-42dc-a2cd-3e0df92eeaf3}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="지출사유" languagecode="1042" />
+                        </labels>
+                        <control id="yts_expensecontents" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="yts_expensecontents" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5140e3c2-0c15-4e76-8fd9-878c5e1fba64}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="공급가액" languagecode="1042" />
+                        </labels>
+                        <control id="yts_supplycost" classid="{533B9E00-756B-4312-95A0-DC888637AC78}" datafieldname="yts_supplycost" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{b992d6b0-1ee4-42d7-a7c3-d5d23e9d37c0}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="부가세" languagecode="1042" />
+                        </labels>
+                        <control id="yts_tax" classid="{533B9E00-756B-4312-95A0-DC888637AC78}" datafieldname="yts_tax" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{0c4bb496-4b94-4578-9958-341f22c822fb}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="총금액" languagecode="1042" />
+                        </labels>
+                        <control id="yts_totalcost" classid="{533B9E00-756B-4312-95A0-DC888637AC78}" datafieldname="yts_totalcost" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{db5f05f7-bde6-4658-974c-2aef9c896a0b}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="기타사항" languagecode="1042" />
+                        </labels>
+                        <control id="yts_contents" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="yts_contents" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+                <section name="null_section_3" id="a66007b3-653f-4a3d-adc1-1f07c1d373c1" IsUserDefined="0" locklevel="0" showlabel="false" showbar="false" layout="varwidth" celllabelalignment="Left" celllabelposition="Left" columns="1" labelwidth="115">
+                  <labels>
+                    <label description="새 섹션" languagecode="1042" />
+                  </labels>
+                  <rows>
+                    <row />
+                    <row>
+                      <cell locklevel="0" id="{0975c76b-a14b-4ba3-a892-7fec6f0de429}" rowspan="4" colspan="1" auto="false">
+                        <labels>
+                          <label description="첨부서류" languagecode="1042" />
+                        </labels>
+                        <control indicationOfSubgrid="true" id="Subgrid_new_1" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}">
+                          <parameters>
+                            <RecordsPerPage>4</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableChartPicker>true</EnableChartPicker>
+                            <ChartGridMode>All</ChartGridMode>
+                            <RelationshipName>yts_attatchmentlist_BudgetRequest_yts_brmaster</RelationshipName>
+                            <TargetEntityType>yts_attatchmentlist</TargetEntityType>
+                            <ViewId>{63A4B631-0F92-4194-BF74-86B50FBF79EC}</ViewId>
+                            <ViewIds>{8D031AA5-2E06-4446-A32B-2C97F6C86748},{63A4B631-0F92-4194-BF74-86B50FBF79EC}</ViewIds>
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                    <row />
+                    <row />
+                    <row />
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{f8f55e6f-3d0a-4e76-bccf-4aa750bc2e06}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{458522a4-45f7-477e-bbab-35a5347cb3cb}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+            <cell id="{9d4a3895-0091-4b58-9ea6-bc6fa06faae2}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+            <cell id="{b786c507-974f-465b-a750-9b1cea09b0c3}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{3234709f-5f31-4683-a893-59361aa7147f}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{ff9d835a-c7c4-45e6-a3c3-44bbe8944646}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+            <cell id="{17efbec0-94ae-4bcf-b85e-17136dab3941}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+            <cell id="{a5e9e542-f055-4d83-a04c-35539668d6cf}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="지출요구서 목록" languagecode="1042" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="이 엔터티의 양식입니다." languagecode="1042" />
+    </Descriptions>
+  </systemform>
+</forms>

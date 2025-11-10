@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="yts_location" localizedName="Location" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <ExternalTypeName></ExternalTypeName>
+  <displaynames>
+    <displayname description="Location" languagecode="1042" />
+  </displaynames>
+  <Descriptions>
+    <Description description="" languagecode="1042" />
+  </Descriptions>
+  <options>
+    <option value="982160000" ExternalValue="" Color="#0059ff" IsHidden="0">
+      <labels>
+        <label description="Changwon R&amp;D Center" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="982160001" ExternalValue="" Color="#11ff00" IsHidden="0">
+      <labels>
+        <label description="Ulsan Office" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+  </options>
+</optionset>

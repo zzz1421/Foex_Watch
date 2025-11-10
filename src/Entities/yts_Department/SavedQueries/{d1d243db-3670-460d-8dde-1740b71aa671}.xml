@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{d1d243db-3670-460d-8dde-1740b71aa671}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yts_departmentname" select="1" icon="1" preview="1">
+        <row name="result" id="yts_departmentid">
+          <cell name="yts_departmentname" width="300" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_department">
+          <attribute name="yts_departmentid" />
+          <attribute name="yts_departmentname" />
+          <attribute name="createdon" />
+          <order attribute="yts_departmentname" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="활성 Departments" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

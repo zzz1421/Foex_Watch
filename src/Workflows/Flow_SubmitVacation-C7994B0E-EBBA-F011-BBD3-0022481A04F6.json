@@ -1,0 +1,155 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_commondataserviceforapps": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "yts_sharedcommondataserviceforapps_54fb5"
+        },
+        "api": {
+          "name": "shared_commondataserviceforapps"
+        }
+      },
+      "shared_wordonlinebusiness": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "yts_sharedwordonlinebusiness_dfd38"
+        },
+        "api": {
+          "name": "shared_wordonlinebusiness"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        },
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        }
+      },
+      "triggers": {
+        "When_a_row_is_added,_modified_or_deleted": {
+          "metadata": {
+            "operationMetadataId": "4c3bd248-c02d-4efe-ae5d-fb99810d5623"
+          },
+          "type": "OpenApiConnectionWebhook",
+          "inputs": {
+            "host": {
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "SubscribeWebhookTrigger",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+            },
+            "parameters": {
+              "subscriptionRequest/message": 3,
+              "subscriptionRequest/entityname": "yts_vacationrequest",
+              "subscriptionRequest/scope": 4
+            },
+            "authentication": "@parameters('$authentication')"
+          },
+          "conditions": [
+            {
+              "expression": "@equals(triggerBody()?['yts_docstatus'], 995490001)"
+            }
+          ]
+        }
+      },
+      "actions": {
+        "Get_a_row_by_ID": {
+          "runAfter": {},
+          "metadata": {
+            "operationMetadataId": "685f9953-5227-4ed2-9ff3-bf6909d19bdf"
+          },
+          "type": "OpenApiConnection",
+          "inputs": {
+            "host": {
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "GetItem",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+            },
+            "parameters": {
+              "entityName": "systemusers",
+              "recordId": "@triggerOutputs()?['body/_yts_submitter_value']"
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "행_나열": {
+          "runAfter": {
+            "Get_a_row_by_ID": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "11d061ce-4b28-4d23-b98d-581556db733a"
+          },
+          "type": "OpenApiConnection",
+          "inputs": {
+            "host": {
+              "connectionName": "shared_commondataserviceforapps",
+              "operationId": "ListRecords",
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_commondataserviceforapps"
+            },
+            "parameters": {
+              "entityName": "yts_employees",
+              "$filter": "cr3c6_email eq '@{outputs('Get_a_row_by_ID')?['body/internalemailaddress']}'",
+              "$top": 1
+            },
+            "authentication": "@parameters('$authentication')"
+          }
+        },
+        "각각에_적용": {
+          "foreach": "@outputs('행_나열')?['body/value']",
+          "actions": {
+            "Populate_a_Microsoft_Word_template": {
+              "runAfter": {},
+              "metadata": {
+                "01JCVTOM3FF236USL4UJFKVZPTUYBMMRKY": "/VacationRequest/DocxTemplete/VR_Templete.docx",
+                "operationMetadataId": "717b7e59-7efc-4a5e-868d-60d64af025ff"
+              },
+              "type": "OpenApiConnection",
+              "inputs": {
+                "host": {
+                  "connectionName": "shared_wordonlinebusiness",
+                  "operationId": "CreateFileItem",
+                  "apiId": "/providers/Microsoft.PowerApps/apis/shared_wordonlinebusiness"
+                },
+                "parameters": {
+                  "source": "sites/foexno1.sharepoint.com,1caff4b8-8207-4e19-a503-7970fd59c68f,3ea9cf58-ae50-4de7-99d6-6b5248bdad4f",
+                  "drive": "b!uPSvHAeCGU6lA3lw_VnGj1jPqT5QrudNmdZrUki9rU8fNcfYH_aCRpKJz2yUBAFV",
+                  "file": "01JCVTOM3FF236USL4UJFKVZPTUYBMMRKY",
+                  "dynamicFileSchema/533769530": "@items('각각에_적용')?['yts_role']",
+                  "dynamicFileSchema/671762539": "@triggerOutputs()?['body/yts_etccontents']",
+                  "dynamicFileSchema/2059126379": "@triggerOutputs()?['body/yts_enddate']",
+                  "dynamicFileSchema/-1573574782": "@items('각각에_적용')?['yts_signimage']",
+                  "dynamicFileSchema/-779572165": "@items('각각에_적용')?['_yts_department_value']",
+                  "dynamicFileSchema/-1971120654": "@items('각각에_적용')?['yts_name']",
+                  "dynamicFileSchema/-1494877827": "@triggerOutputs()?['body/yts_startdate']",
+                  "dynamicFileSchema/-1431956540": "@triggerOutputs()?['body/yts_cotents']",
+                  "dynamicFileSchema/-1124845029": "@triggerOutputs()?['body/yts_vacationtype']"
+                },
+                "authentication": "@parameters('$authentication')"
+              }
+            }
+          },
+          "runAfter": {
+            "행_나열": [
+              "Succeeded"
+            ]
+          },
+          "metadata": {
+            "operationMetadataId": "65dccc21-376b-4aee-976b-e250282b629b"
+          },
+          "type": "Foreach"
+        }
+      }
+    },
+    "templateName": ""
+  },
+  "schemaVersion": "1.0.0.0"
+}

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{c935bb76-16a4-4c0c-bb0b-551d9b7efdb1}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yts_title" select="1" icon="1" preview="1">
+        <row name="result" id="yts_equipmentlogid">
+          <cell name="yts_equipment" width="150" />
+          <cell name="yts_logtype" width="100" />
+          <cell name="yts_title" width="300" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_equipmentlog">
+          <attribute name="yts_equipmentlogid" />
+          <attribute name="yts_title" />
+          <attribute name="createdon" />
+          <order attribute="yts_title" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="yts_equipment" />
+          <attribute name="yts_logtype" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="장비 이력" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

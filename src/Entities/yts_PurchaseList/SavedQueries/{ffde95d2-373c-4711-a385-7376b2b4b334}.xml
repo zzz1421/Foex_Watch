@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{ffde95d2-373c-4711-a385-7376b2b4b334}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yts_item" select="1" icon="1" preview="1">
+        <row name="result" id="yts_purchaselistid">
+          <cell name="yts_number" width="100" />
+          <cell name="yts_item" width="90" />
+          <cell name="yts_quantity" width="100" />
+          <cell name="yts_supplyprice" width="119" />
+          <cell name="yts_contents" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_purchaselist">
+          <attribute name="yts_purchaselistid" />
+          <attribute name="yts_item" />
+          <attribute name="createdon" />
+          <order attribute="yts_item" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="yts_contents" />
+          <attribute name="yts_number" />
+          <attribute name="yts_quantity" />
+          <attribute name="yts_supplyprice" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="구매내역" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

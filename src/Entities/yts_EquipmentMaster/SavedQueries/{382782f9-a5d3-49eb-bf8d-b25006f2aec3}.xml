@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{382782f9-a5d3-49eb-bf8d-b25006f2aec3}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yts_no" select="1" icon="1" preview="1">
+        <row name="result" id="yts_equipmentmasterid">
+          <cell name="yts_no" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>1</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_equipmentmaster">
+          <attribute name="yts_equipmentmasterid" />
+          <attribute name="yts_no" />
+          <attribute name="createdon" />
+          <order attribute="yts_no" descending="false" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="EquipmentMaster의 상세하게 찾기 보기" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

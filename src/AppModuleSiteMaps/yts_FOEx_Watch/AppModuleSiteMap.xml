@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppModuleSiteMap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SiteMapUniqueName>yts_FOEx_Watch</SiteMapUniqueName>
+  <EnableCollapsibleGroups>False</EnableCollapsibleGroups>
+  <ShowHome>True</ShowHome>
+  <ShowPinned>True</ShowPinned>
+  <ShowRecents>True</ShowRecents>
+  <SiteMap IntroducedVersion="7.0.0.0">
+    <Area Id="area_8de688c1" ResourceId="SitemapDesigner.NewTitle" DescriptionResourceId="SitemapDesigner.NewTitle" ShowGroups="true" IntroducedVersion="7.0.0.0">
+      <Titles>
+        <Title LCID="1042" Title="영역 1" />
+      </Titles>
+      <Group Id="group_acaeaba9" ResourceId="SitemapDesigner.NewGroup" DescriptionResourceId="SitemapDesigner.NewGroup" IntroducedVersion="7.0.0.0" IsProfile="false" ToolTipResourseId="SitemapDesigner.Unknown">
+        <Titles>
+          <Title LCID="1042" Title="기준 정보" />
+        </Titles>
+        <SubArea Id="subarea_dd6fd802" VectorIcon="/WebResources/adx_contacts.svg" Icon="/WebResources/adx_contacts.svg" Entity="yts_employee" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1042" Title="직원 목록" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_5d69d697" VectorIcon="/WebResources/mspp_entity_lists.svg" Icon="/WebResources/mspp_entity_lists.svg" Entity="yts_projectmaster" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1042" Title="프로젝트 목록" />
+          </Titles>
+        </SubArea>
+      </Group>
+      <Group Id="group_16162979" ResourceId="SitemapDesigner.NewGroup" DescriptionResourceId="SitemapDesigner.NewGroup" IntroducedVersion="7.0.0.0" IsProfile="false" ToolTipResourseId="SitemapDesigner.Unknown">
+        <Titles>
+          <Title LCID="1042" Title="장비 정보" />
+        </Titles>
+        <SubArea Id="subarea_8a97efbd" VectorIcon="/WebResources/yts_EquipmentMaster" Icon="/WebResources/yts_EquipmentMaster" Entity="yts_equipmentmaster" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1042" Title="장비 목록" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_84af5924" VectorIcon="/WebResources/yts_maintenance" Icon="/WebResources/yts_maintenance" Entity="yts_maintenancemanagement" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1042" Title="유지보수 기록" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_15af3533" VectorIcon="/WebResources/yts_calibration" Icon="/WebResources/yts_calibration" Entity="yts_calibrationmanagement" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1042" Title="교정 기록" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_7eb2f3c6" VectorIcon="/WebResources/yts_ConfirmLog" Icon="/WebResources/yts_ConfirmLog" Entity="yts_equipmentlog" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1042" Title="장비 이력" />
+          </Titles>
+        </SubArea>
+      </Group>
+      <Group Id="group_4dea06e0" ResourceId="SitemapDesigner.NewGroup" DescriptionResourceId="SitemapDesigner.NewGroup" IntroducedVersion="7.0.0.0" IsProfile="false" ToolTipResourseId="SitemapDesigner.Unknown">
+        <Titles>
+          <Title LCID="1042" Title="결재 정보" />
+        </Titles>
+        <SubArea Id="subarea_e16b0889" VectorIcon="/WebResources/yts_airplane" Icon="/WebResources/yts_airplane" Entity="yts_vacationrequest" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1042" Title="휴가 목록" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_f3adbc91" VectorIcon="/WebResources/yts_Business" Icon="/WebResources/yts_Business" Entity="yts_btmaster" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1042" Title="출장 목록" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_caaad5fc" VectorIcon="/WebResources/yts_AOP" Icon="/WebResources/yts_AOP" Entity="yts_brmaster" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1042" Title="지출요구서 목록" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_a48414b7" VectorIcon="/WebResources/yts_money" Icon="/WebResources/yts_money" Entity="yts_aopmaster" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1042" Title="구매승인서 목록" />
+          </Titles>
+        </SubArea>
+        <SubArea Id="subarea_657c998f" VectorIcon="/WebResources/yts_ConfirmLog" Icon="/WebResources/yts_ConfirmLog" Entity="yts_confirmlog1" Client="All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web" AvailableOffline="true" PassParams="false" Sku="All,OnPremise,Live,SPLA">
+          <Titles>
+            <Title LCID="1042" Title="문서 이력" />
+          </Titles>
+        </SubArea>
+      </Group>
+    </Area>
+  </SiteMap>
+  <LocalizedNames>
+    <LocalizedName description="FOEx_Watch" languagecode="1042" />
+  </LocalizedNames>
+</AppModuleSiteMap>

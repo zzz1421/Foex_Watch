@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{2f9118df-f5e8-4aa3-80ab-943d9f2528f9}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yts_no" select="1" icon="1" preview="1">
+        <row name="result" id="yts_equipmentmasterid">
+          <cell name="yts_no" width="128" />
+          <cell name="yts_name" width="100" />
+          <cell name="yts_location" width="100" />
+          <cell name="yts_finalcalibrationdate" width="175" />
+          <cell name="yts_nextcalibrationdate" width="172" />
+          <cell name="yts_remark" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_equipmentmaster">
+          <attribute name="yts_equipmentmasterid" />
+          <attribute name="yts_no" />
+          <attribute name="createdon" />
+          <order attribute="yts_no" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="yts_name" />
+          <attribute name="yts_finalcalibrationdate" />
+          <attribute name="yts_nextcalibrationdate" />
+          <attribute name="yts_location" />
+          <attribute name="yts_remark" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="장비 목록" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

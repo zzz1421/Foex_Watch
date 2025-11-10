@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="cr3c6_confirmstatus" localizedName="ConfirmStatus" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <ExternalTypeName></ExternalTypeName>
+  <displaynames>
+    <displayname description="ConfirmStatus" languagecode="1042" />
+  </displaynames>
+  <Descriptions>
+    <Description description="" languagecode="1042" />
+  </Descriptions>
+  <options>
+    <option value="995490000" ExternalValue="" Color="#ffb300" IsHidden="0">
+      <labels>
+        <label description="작성중" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="995490001" ExternalValue="" Color="#00fff2" IsHidden="0">
+      <labels>
+        <label description="승인 중(1차)" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="995490002" ExternalValue="" Color="#0026ff" IsHidden="0">
+      <labels>
+        <label description="승인 중(2차)" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="995490003" ExternalValue="" Color="#11ff00" IsHidden="0">
+      <labels>
+        <label description="승인완료" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="995490004" ExternalValue="" Color="#ff0004" IsHidden="0">
+      <labels>
+        <label description="반려" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+  </options>
+</optionset>

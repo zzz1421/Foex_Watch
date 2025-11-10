@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{fe214146-d106-41e1-b9ff-257b4fb2fe58}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yts_title" select="1" icon="1" preview="1">
+        <row name="result" id="yts_btmasterid">
+          <cell name="yts_docstatus" width="107" />
+          <cell name="yts_title" width="300" />
+          <cell name="yts_submitter" width="106" />
+          <cell name="yts_project" width="100" />
+          <cell name="yts_startdate" width="102" />
+          <cell name="yts_enddate" width="100" />
+          <cell name="yts_location" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_btmaster">
+          <attribute name="yts_btmasterid" />
+          <attribute name="yts_title" />
+          <attribute name="createdon" />
+          <order attribute="yts_title" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="yts_docstatus" />
+          <attribute name="yts_project" />
+          <attribute name="yts_startdate" />
+          <attribute name="yts_enddate" />
+          <attribute name="yts_location" />
+          <attribute name="yts_submitter" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="출장 목록" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

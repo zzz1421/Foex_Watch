@@ -1,0 +1,180 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{c5cfecde-942a-469d-976a-6cd71c54ece6}</formid>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form headerdensity="HighWithControls" shownavigationbar="false">
+      <tabs>
+        <tab verticallayout="true" id="{e2e82a39-9107-42d5-b6c3-b6c22d78513a}" IsUserDefined="1" name="내용입력">
+          <labels>
+            <label description="내용입력" languagecode="1042" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{95e3c26b-efba-4cb6-9c81-a8b6f3d32910}">
+                  <labels>
+                    <label description="일반" languagecode="1042" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{eb64e195-f93b-460b-ae1e-d0fc1c7629ef}">
+                        <labels>
+                          <label description="장비번호" languagecode="1042" />
+                        </labels>
+                        <control id="yts_no" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="yts_no" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{32c75697-f044-4aee-80bc-948ced0138a1}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="구분" languagecode="1042" />
+                        </labels>
+                        <control id="yts_div" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="yts_div" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e9992958-16e6-4b1c-bfe2-b5e0db84d907}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="장비명" languagecode="1042" />
+                        </labels>
+                        <control id="yts_name" classid="{4273EDBD-AC1D-40D3-9FB2-095C621B552D}" datafieldname="yts_name" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{bec5cd5f-85dd-4251-b319-16e6af75d94b}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="수량" languagecode="1042" />
+                        </labels>
+                        <control id="yts_quantity" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="yts_quantity" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{18a504e3-951d-45da-a333-5cde3d42277d}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="사양" languagecode="1042" />
+                        </labels>
+                        <control id="yts_spec" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="yts_spec" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{405c82db-ac99-45bd-9942-3145d6c9bdb2}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="위치" languagecode="1042" />
+                        </labels>
+                        <control id="yts_location" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="yts_location" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{a173dbdc-5236-4706-8698-1022e18572d3}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="교정여부" languagecode="1042" />
+                        </labels>
+                        <control id="yts_calibration" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="yts_calibration" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e4dcaa92-0d4b-4b45-99e4-f63a518d2c42}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="교정주기" languagecode="1042" />
+                        </labels>
+                        <control id="yts_calibrationcycle" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="yts_calibrationcycle" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{c75d05a1-3edd-40ed-8016-a56bdf58b603}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="최종교정일자" languagecode="1042" />
+                        </labels>
+                        <control id="yts_finalcalibrationdate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="yts_finalcalibrationdate" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{27ca607a-7b4b-4042-b01d-30dacb192ace}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="다음교정일자" languagecode="1042" />
+                        </labels>
+                        <control id="yts_nextcalibrationdate" classid="{5B773807-9FB2-42DB-97C3-7A91EFF8ADFF}" datafieldname="yts_nextcalibrationdate" disabled="true" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{133c3a6d-ff77-4429-998d-47206823ab2f}" locklevel="0" colspan="1" rowspan="1">
+                        <labels>
+                          <label description="특이사항" languagecode="1042" />
+                        </labels>
+                        <control id="yts_remark" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="yts_remark" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{1ea47121-cd3f-484e-9dc2-e717e9b6572c}" visible="false">
+                        <labels>
+                          <label description="담당자" languagecode="1042" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" disabled="true" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{f8332a78-406a-48e8-a2cf-bb70ac89e5ae}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{e81477bf-a74a-495e-a67a-0b5aa3a5e908}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+            <cell id="{a30cd588-7323-4de4-aaef-3b35dbee9b4e}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+            <cell id="{73d232df-4b37-4623-8cb7-d8eff7194233}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{2f81d375-394b-40c9-ae52-b7169436234e}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{aa51f8fc-064a-42a9-a6f6-3f50bed1f70a}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+            <cell id="{9600e848-ecb7-4bca-9adc-d1d85b1ea561}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+            <cell id="{5d092a71-1987-448a-97a6-1629a70d1024}" showlabel="false">
+              <labels>
+                <label description="" languagecode="1042" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="0" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="정보" languagecode="1042" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="이 엔터티의 양식입니다." languagecode="1042" />
+    </Descriptions>
+  </systemform>
+</forms>

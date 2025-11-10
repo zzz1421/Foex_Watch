@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>1</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{a0513ab5-2300-4884-95c8-71031f2bad76}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yts_item" select="1" icon="1" preview="1">
+        <row name="result" id="yts_purchaselistid">
+          <cell name="yts_item" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>4</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_purchaselist">
+          <attribute name="yts_purchaselistid" />
+          <attribute name="yts_item" />
+          <attribute name="createdon" />
+          <order attribute="yts_item" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <filter type="or" isquickfindfields="1">
+            <condition attribute="yts_item" operator="like" value="{0}" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="활성 PurchaseLists의 빠른 찾기" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

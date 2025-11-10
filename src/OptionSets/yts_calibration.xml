@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<optionset Name="yts_calibration" localizedName="Calibration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <OptionSetType>picklist</OptionSetType>
+  <IsGlobal>1</IsGlobal>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <ExternalTypeName></ExternalTypeName>
+  <displaynames>
+    <displayname description="Calibration" languagecode="1042" />
+  </displaynames>
+  <Descriptions>
+    <Description description="" languagecode="1042" />
+  </Descriptions>
+  <options>
+    <option value="982160000" ExternalValue="" Color="#ff0000" IsHidden="0">
+      <labels>
+        <label description="비대상" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="982160001" ExternalValue="" Color="#001aff" IsHidden="0">
+      <labels>
+        <label description="대상" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="982160002" ExternalValue="" Color="#1aff00" IsHidden="0">
+      <labels>
+        <label description="사용전 검증" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+    <option value="982160003" ExternalValue="" Color="#ffc800" IsHidden="0">
+      <labels>
+        <label description="사용전 교정" languagecode="1042" />
+      </labels>
+      <Descriptions>
+        <Description description="" languagecode="1042" />
+      </Descriptions>
+    </option>
+  </options>
+</optionset>

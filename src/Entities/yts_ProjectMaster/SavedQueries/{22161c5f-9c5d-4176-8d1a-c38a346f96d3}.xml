@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{22161c5f-9c5d-4176-8d1a-c38a346f96d3}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="yts_projectname" select="1" icon="1" preview="1">
+        <row name="result" id="yts_projectmasterid">
+          <cell name="yts_projectname" width="300" />
+          <cell name="yts_projectstatus" width="128" />
+          <cell name="yts_projectmanager" width="143" />
+          <cell name="yts_startdate" width="102" />
+          <cell name="yts_enddate" width="100" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="yts_projectmaster">
+          <attribute name="yts_projectmasterid" />
+          <attribute name="yts_projectname" />
+          <attribute name="createdon" />
+          <attribute name="yts_enddate" />
+          <attribute name="yts_projectmanager" />
+          <attribute name="yts_projectstatus" />
+          <attribute name="yts_startdate" />
+          <order attribute="yts_startdate" descending="false" />
+          <order attribute="yts_projectname" descending="false" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="프로젝트 목록" languagecode="1042" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

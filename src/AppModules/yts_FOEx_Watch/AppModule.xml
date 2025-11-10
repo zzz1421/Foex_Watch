@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppModule>
+  <UniqueName>yts_FOEx_Watch</UniqueName>
+  <IntroducedVersion>1.0.0.0</IntroducedVersion>
+  <WebResourceId>953b9fac-1e5e-e611-80d6-00155ded156f</WebResourceId>
+  <OptimizedFor></OptimizedFor>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <FormFactor>1</FormFactor>
+  <ClientType>4</ClientType>
+  <NavigationType>0</NavigationType>
+  <AppModuleComponents>
+    <AppModuleComponent type="1" schemaName="yts_aopmaster" />
+    <AppModuleComponent type="1" schemaName="yts_brmaster" />
+    <AppModuleComponent type="1" schemaName="yts_btmaster" />
+    <AppModuleComponent type="1" schemaName="yts_calibrationmanagement" />
+    <AppModuleComponent type="1" schemaName="yts_confirmlog1" />
+    <AppModuleComponent type="1" schemaName="yts_employee" />
+    <AppModuleComponent type="1" schemaName="yts_equipmentlog" />
+    <AppModuleComponent type="1" schemaName="yts_equipmentmaster" />
+    <AppModuleComponent type="1" schemaName="yts_maintenancemanagement" />
+    <AppModuleComponent type="1" schemaName="yts_projectmaster" />
+    <AppModuleComponent type="1" schemaName="yts_vacationrequest" />
+    <AppModuleComponent type="62" schemaName="yts_FOEx_Watch" />
+  </AppModuleComponents>
+  <AppModuleRoleMaps>
+    <Role id="{627090ff-40a3-4053-8790-584edc5be201}" />
+    <Role id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+  </AppModuleRoleMaps>
+  <LocalizedNames>
+    <LocalizedName description="FOEx_Watch" languagecode="1042" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description description="사내 업무 프로그램입니다." languagecode="1042" />
+  </Descriptions>
+  <appsettings>
+    <appsetting settingdefinitionid.uniquename="AppChannel">
+      <iscustomizable>1</iscustomizable>
+      <value>1</value>
+    </appsetting>
+  </appsettings>
+</AppModule>
